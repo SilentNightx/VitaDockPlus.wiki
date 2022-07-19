@@ -4,4 +4,4 @@ We can't forget to give the image some style!
 2. Set theme to Adwaita-dark using `lxappearance`  
 3. Set icon theme to VitaDock+ using `lxappearance` (located in /usr/share/icons/)  
 4. Rearrange taskbar elements  
-5. 
+5. Set the splash screen theme `sudo plymouth-set-default-theme -R spinfinity`
