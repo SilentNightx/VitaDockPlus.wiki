@@ -22,8 +22,8 @@ boot_txt_e.sh - Enables boot messages.
 format.sh - Deletes `1.txt` and reboots.  
 
 Unused scripts:  
-lowlatency.sh - Enables low latency mode and reboots.  
-disablelowlatency.sh - Disables low latency mode and reboots.  
+lowlatency.sh - Disables desktop environment and reboots.  
+disablelowlatency.sh - Enables desktop environment and reboots.  
 
 The majority of VitaDock+ functionality comes from the scripts in the /home/pi folder but these triggers are needed tell the OS to load them when required.
 
