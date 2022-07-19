@@ -1,6 +1,6 @@
 The majority of VitaDock+ functionality comes from the scripts in the /home/pi folder but these triggers are needed tell the OS to load them when required.
 
-`/home/pi/.config/autostart/Vita` loads `autostart.sh` at boot  
+`/home/pi/.config/autostart/Vita` loads `autorun.sh` at boot  
 
 `/etc/xdg/autostart/1stboot.desktop` loads `1stboot.sh` at boot  
 
