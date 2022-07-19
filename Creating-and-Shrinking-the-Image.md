@@ -10,8 +10,8 @@ Install pishrink if you haven't already:
 Creating the image:
 1. Forget any WiFi networks and Bluetooth devices, disable WiFi, clean up loose files and anything personal.
 2. Delete `/var/swap` to remove current swapfile.
-3. Delete bash history using `history -c`.
-3. Delete `/home/pi/1.txt` to reset intro message and shut down.
+3. Delete `/home/pi/1.txt` to reset intro message.
+3. Delete bash history using `history -c` and shut down.
 4. Use win32diskimager to get an image from a Windows machine.  
 5. Put the image on a USB drive then plug it into the Pi and boot with the SD you imaged.  
 6. Open a terminal and navigate to the folder where the image is on your USB drive.  
