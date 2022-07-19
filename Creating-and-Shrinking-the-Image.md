@@ -1,3 +1,7 @@
+Slim down image:
+1. Find unnecessary packages with `dpkg-query -Wf '${Installed-Size}\t${Package}\n' | sort -n` and remove them with `sudo apt remove` and `sudo apt purge`.
+2. Clean up with `sudo apt clean && sudo apt autoclean && sudo apt autoremove`.
+
 Install pishrink if you haven't already:  
 1. `wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh`  
 2. `chmod +x pishrink.sh`  
@@ -5,7 +9,9 @@ Install pishrink if you haven't already:
 
 Creating the image:
 1. Forget any WiFi networks and Bluetooth devices, disable WiFi, clean up loose files and anything personal.
-2. Use win32diskimager to get an image.  
-3. Put the image on a USB drive then plug it into the Pi and boot with the SD you imaged.  
-4. Open a terminal and navigate to the folder where the image is on your USB drive.  
-5. Run `sudo pishrink.sh -s -p 'name of your image'`. Make sure you use the `-s` option. This disables filesystem expansion on first boot which is a broken feature that will corrupt the filesystem. Also make sure to use `-p` to remove any logs that might contain sensitive information.  
+2. Delete `/var/swap` to remove current swapfile.
+3. Delete `/home/pi/1.txt` to reset intro message and shut down.
+4. Use win32diskimager to get an image from a Windows machine.  
+5. Put the image on a USB drive then plug it into the Pi and boot with the SD you imaged.  
+6. Open a terminal and navigate to the folder where the image is on your USB drive.  
+7. Run `sudo pishrink.sh -s -p 'name of your image'`. Make sure you use the `-s` option. This disables filesystem expansion on first boot which is a broken feature that will corrupt the filesystem. Also make sure to use `-p` to remove any logs that might contain sensitive information.  
