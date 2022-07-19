@@ -8,7 +8,7 @@ Omxplayer has been removed from official repos, vlc is slower than other players
 
 Therefore VitaDock+ now uses mpv for video streaming which is a good all rounder.
 
-Install:
-sudo apt install mpv -y
+Install:  
+`sudo apt install mpv -y`
 
 VitaDock+ starts mpv using /home/pi/run.sh for Vita or /home/pi/runswitch.sh for Switch.
