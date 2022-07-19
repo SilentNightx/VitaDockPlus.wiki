@@ -1,6 +1,7 @@
 Slim down image:
 1. Find unnecessary packages with `dpkg-query -Wf '${Installed-Size}\t${Package}\n' | sort -n` and remove them with `sudo apt remove` and `sudo apt purge`.
-2. Clean up with `sudo apt clean && sudo apt autoclean && sudo apt autoremove`.
+2. Clean up with `sudo apt clean && sudo apt autoclean && sudo apt autoremove` && `sudo apt purge`.
+3. Delete everything in `/root/.local/share/Trash/files`, `/root/.local/share/Trash/info`, `/home/pi/.local/share/Trash/files`,`/home/pi/.local/share/Trash/info`, `/var/log/journal`
 
 Install pishrink if you haven't already:  
 1. `wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh`  
