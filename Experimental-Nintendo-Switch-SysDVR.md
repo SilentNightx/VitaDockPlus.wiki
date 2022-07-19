@@ -1,4 +1,4 @@
-To install the experimental Switch SysDVR feature we first need to install dotnet 6
+To install the experimental Switch SysDVR feature we first need to install dotnet 6 using pjgpetecodes script.
 1. `wget -O - https://raw.githubusercontent.com/pjgpetecodes/dotnet6pi/master/install.sh | sudo bash`  
 2. `sudo reboot now`  
 
