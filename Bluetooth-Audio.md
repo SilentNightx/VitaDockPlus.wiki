@@ -6,9 +6,9 @@ Install:
 `sudo nano /etc/apt/sources.list`
 
 Change
-`deb http://raspbian.raspberrypi.org.raspbian/ bullseye main contrib non-free rpi`
-to
-`deb http://raspbian.raspberrypi.org.raspbian/ bookworm main contrib non-free rpi`
+`deb http://raspbian.raspberrypi.org.raspbian/ bullseye main contrib non-free rpi`  
+to  
+`deb http://raspbian.raspberrypi.org.raspbian/ bookworm main contrib non-free rpi`  
 
 `sudo apt update`
 
