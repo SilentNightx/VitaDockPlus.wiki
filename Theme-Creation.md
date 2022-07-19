@@ -1,6 +1,6 @@
 We can't forget to give the image some style!
 
-1. Set desktop wallpaper to /home/pi/Pictures/PSPIC.png  
+1. Set desktop wallpaper to `/home/pi/Pictures/PSPIC.png`  
 2. Set theme to Adwaita-dark using `lxappearance`  
 3. Set icon theme to VitaDock+ using `lxappearance` (located in `/usr/share/icons/`)  
 4. Rearrange taskbar elements  
