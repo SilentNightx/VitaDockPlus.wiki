@@ -1,21 +1,21 @@
-Descriptions of scripts:
-1stboot.sh - Displays the first boot message `intro.txt` if `1.txt` doesn't exist in `/home/pi/` and then creates `1.txt`.
-autorun.sh - The commands in this script run when the Desktop starts loading. It's called by `/home/pi/.config/autostart/vita.desktop`.
-boot_txt_d.sh - Disables boot messages.
-boot_txt_e.sh - Enables boot messages.
-d.sh - Contains commands that are run when a Vita is unplugged. It is called by `/etc/udev/rules.d/92-dvita.rules`.
-disablelowlatency.sh - Disables low latency mode and reboots.
-format.sh - Deletes `1.txt` and reboots.
-fps.sh - Sets the contents of `vitadock.conf` to `fps`.
-lowlatency.sh - Enables low latency mode and reboots.
-pc.sh - Sets the contents of `vitadock.conf` to `pc`.
-res.sh - Sets the contents of `vitadock.conf` to `res`.
-run.sh - Contains commands that are run when a Vita is plugged in. It is called by `/etc/systemd/user/vita.service` which is called by `/etc/udev/rules.d/91-vita.rules`.
-screensaveroff.sh - Disables the screensaver.
-screensaveron.sh - Enables the screensaver.
-sharpscale.sh - Sets the contents of `vitadock.conf` to `sharp`.
-switchbt.sh - Switches to dongle bluetooth.
-switchbtti.sh - Switches to internal bluetooth.
+Descriptions of scripts:  
+1stboot.sh - Displays the first boot message `intro.txt` if `1.txt` doesn't exist in `/home/pi/` and then creates `1.txt`.  
+autorun.sh - The commands in this script run when the Desktop starts loading. It's called by `/home/pi/.config/autostart/vita.desktop`.  
+boot_txt_d.sh - Disables boot messages.  
+boot_txt_e.sh - Enables boot messages.  
+d.sh - Contains commands that are run when a Vita is unplugged. It is called by `/etc/udev/rules.d/92-dvita.rules`.  
+disablelowlatency.sh - Disables low latency mode and reboots.  
+format.sh - Deletes `1.txt` and reboots.  
+fps.sh - Sets the contents of `vitadock.conf` to `fps`.  
+lowlatency.sh - Enables low latency mode and reboots.  
+pc.sh - Sets the contents of `vitadock.conf` to `pc`.  
+res.sh - Sets the contents of `vitadock.conf` to `res`.  
+run.sh - Contains commands that are run when a Vita is plugged in. It is called by `/etc/systemd/user/vita.service` which is called by `/etc/udev/rules.d/91-vita.rules`.  
+screensaveroff.sh - Disables the screensaver.  
+screensaveron.sh - Enables the screensaver.  
+sharpscale.sh - Sets the contents of `vitadock.conf` to `sharp`.  
+switchbt.sh - Switches to dongle bluetooth.  
+switchbtti.sh - Switches to internal bluetooth.  
 
 The majority of VitaDock+ functionality comes from the scripts in the /home/pi folder but these triggers are needed tell the OS to load them when required.
 
