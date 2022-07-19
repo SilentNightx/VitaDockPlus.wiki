@@ -1,4 +1,4 @@
-Make sure pishrink is installed:  
+Install pishrink if you haven't already:  
 1. `wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh`  
 2. `chmod +x pishrink.sh`  
 3. `sudo mv pishrink.sh /usr/local/bin`  
