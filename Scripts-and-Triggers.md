@@ -3,8 +3,8 @@ Descriptions of scripts
 Main scripts:  
 1stboot.sh - Displays the first boot message `intro.txt` if `1.txt` doesn't exist in `/home/pi/` and then creates `1.txt`.  
 autorun.sh - The commands in this script run when the Desktop starts loading.  
-run.sh - Contains commands that are run when a Vita is plugged in.
-runswitch.sh - Contains commands that are run when a Switch is plugged in.
+run.sh - Contains commands that are run when a Vita is plugged in.  
+runswitch.sh - Contains commands that are run when a Switch is plugged in.  
 d.sh - Contains commands that are run when a Vita is unplugged.  
 dswitch.sh - Contains commands that are run when a Switch is unplugged.  
 screensaveron.sh - Enables the screensaver.  
