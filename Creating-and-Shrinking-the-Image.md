@@ -9,7 +9,7 @@ Install pishrink if you haven't already:
 
 Creating the image:
 1. Forget any WiFi networks and Bluetooth devices, disable WiFi, clean up loose files and anything personal.
-2. Delete `/var/swap` to remove current swapfile.
+2. Delete the current swapfile with `sudo swapoff -a` `sudo rm -r /var/swap` `sudo swapon -a`.
 3. Delete `/home/pi/1.txt` to reset intro message.
 3. Delete bash history using `history -c` and shut down.
 4. Use win32diskimager to get an image from a Windows machine.  
