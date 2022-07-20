@@ -2,6 +2,7 @@ Slim down image:
 1. Find unnecessary packages with `dpkg-query -Wf '${Installed-Size}\t${Package}\n' | sort -n` and remove them with `sudo apt remove`.
 2. Clean up with `sudo apt clean && sudo apt autoclean && sudo apt autoremove` && `sudo apt purge`.
 3. Delete everything in `/root/.local/share/Trash/files`, `/root/.local/share/Trash/info`, `/home/pi/.local/share/Trash/files`,`/home/pi/.local/share/Trash/info`, and `/var/log/journal`.
+4. Sometimes root trash looks like it was deleted when it wasn't. Just to make sure use `sudo apt install trash-cli` and `sudo trash-empty`. You can also verify the normal trash is removed by running `trash-empty` without sudo.
 
 Install pishrink if you haven't already:  
 1. `wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh`  
