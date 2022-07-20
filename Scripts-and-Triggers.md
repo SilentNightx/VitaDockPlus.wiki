@@ -23,7 +23,8 @@ format.sh - Deletes `1.txt` and reboots.
 
 Unused scripts:  
 lowlatency.sh - Disables desktop environment and reboots.  
-disablelowlatency.sh - Enables desktop environment and reboots.  
+disablelowlatency.sh - Enables desktop environment and reboots.
+msg1.sh - Shows waiting for connection banner.  
 
 The majority of VitaDock+ functionality comes from the scripts in the /home/pi folder but these triggers are needed tell the OS to load them when required.
 
