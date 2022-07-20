@@ -1,5 +1,5 @@
 Slim down image:
-1. Find unnecessary packages with `dpkg-query -Wf '${Installed-Size}\t${Package}\n' | sort -n` and remove them with `sudo apt remove` and `sudo apt purge`.
+1. Find unnecessary packages with `dpkg-query -Wf '${Installed-Size}\t${Package}\n' | sort -n` and remove them with `sudo apt remove`.
 2. Clean up with `sudo apt clean && sudo apt autoclean && sudo apt autoremove` && `sudo apt purge`.
 3. Delete everything in `/root/.local/share/Trash/files`, `/root/.local/share/Trash/info`, `/home/pi/.local/share/Trash/files`,`/home/pi/.local/share/Trash/info`, and `/var/log/journal`.
 
