@@ -12,3 +12,5 @@ Install:
 `sudo apt install mpv -y`
 
 VitaDock+ starts mpv using `/home/pi/run.sh` for Vita or `/home/pi/runswitch.sh` for Switch.
+
+For more performance run `sudo raspi-config` go to Advanced and disable compositor.
