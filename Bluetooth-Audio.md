@@ -21,3 +21,5 @@ to
 7. `sudo apt update`
 
 8. `sudo reboot now`
+
+To change the name broadcasted run `sudo hostnamectl set-hostname "VitaDock+" --pretty`.
