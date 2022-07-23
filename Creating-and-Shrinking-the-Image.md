@@ -20,3 +20,5 @@ Creating the image:
 2. Put the image on a USB drive then plug it into the Pi and boot with the SD you imaged.  
 3. Open a terminal and navigate to the folder where the image is on your USB drive.  
 4. Run `sudo pishrink.sh -s -p 'name of your image'`. Make sure you use the `-s` option. This disables filesystem expansion on first boot which is a broken feature that will corrupt the filesystem. Also make sure to use `-p` to remove any logs that might contain sensitive information.  
+
+If image turns out too large you can extract the image on a Windows machine and examine what you can get rid of with WizTree.
