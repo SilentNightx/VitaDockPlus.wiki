@@ -15,8 +15,8 @@ Slim down image:
 9. Turn swap back on with `sudo swapon -a`.
 10. Delete bash history using `history -c` and shut down.
 
-Creating the image:
-4. Use win32diskimager to get an image from a Windows machine.  
-5. Put the image on a USB drive then plug it into the Pi and boot with the SD you imaged.  
-6. Open a terminal and navigate to the folder where the image is on your USB drive.  
-7. Run `sudo pishrink.sh -s -p 'name of your image'`. Make sure you use the `-s` option. This disables filesystem expansion on first boot which is a broken feature that will corrupt the filesystem. Also make sure to use `-p` to remove any logs that might contain sensitive information.  
+Creating the image:  
+1. Use win32diskimager to get an image from a Windows machine.  
+2. Put the image on a USB drive then plug it into the Pi and boot with the SD you imaged.  
+3. Open a terminal and navigate to the folder where the image is on your USB drive.  
+4. Run `sudo pishrink.sh -s -p 'name of your image'`. Make sure you use the `-s` option. This disables filesystem expansion on first boot which is a broken feature that will corrupt the filesystem. Also make sure to use `-p` to remove any logs that might contain sensitive information.  
