@@ -4,7 +4,7 @@ Currently Pis use v4l2m2m for hardware acceleration. Pis previously used OMX for
 
 Raspberry Pi hardware accelerated video player options have historically included omxplayer, vlc, mplayer, ffplay, and mpv.
 
-Omxplayer has been removed from official repos, vlc is slower than other players and UVC playback was broken when I tried it, mplayer has very low latency but it has bad tearing issues, and although ffplay is the fastest and is included in official repos now it does colors poorly and is no longer needed for maintaining compatibility with old hardware (ffplay is still the player for Pi 1 and Pi Zero 1 in the Legacy VitaDock+ image).
+Omxplayer has been removed from official repos, vlc is slower than other players and UVC playback was broken when I tried it, mplayer has very low latency but it has bad tearing issues, and although ffplay is the fastest and is included in official repos now it does colors poorly and is no longer needed for maintaining compatibility with old hardware (ffplay is still the player for Pi 1 and Pi Zero 1 in the Current VitaDock+ image).
 
 Therefore VitaDock+ now uses mpv for video streaming which is a good all rounder.
 
