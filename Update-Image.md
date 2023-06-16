@@ -1,4 +1,4 @@
-First check that there's not a new major release. To update the packages and make sure the image works on new Pis do the following:
+2. First check that there's not a new major release. To update the packages and make sure the image works on new Pis do the following:
 1. `sudo apt update`
 2. `sudo apt full-upgrade`
 3. `sudo reboot now`
