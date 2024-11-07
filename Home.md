@@ -5,4 +5,5 @@ The goal of this wiki is to provide enough information that VitaDock+ can be rec
 Needless to say you start by copying the source files to the Pi SD and making the .sh files in /home/pi executable.
 
 `cd /home/pi`
+
 `sudo find . -type f -iname "*.sh" -print0 | xargs -0 chmod 755`
